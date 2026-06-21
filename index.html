@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI映像制作ツールマップ</title>
+  <meta name="description" content="AI映画・AIショート動画・AI広告動画の制作工程と、各工程で使う代表的なAIサービスを整理したツールカタログ。脚本・画像・動画・声・音楽・編集まで、工程ごとに最適なツールを探せます。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>AI映像制作ツールマップ</h1>
+      <p class="sub">脚本、画像、動画、声、音楽、編集まで。<br />AI制作工程ごとに最適なツールを探せます。</p>
+      <nav class="hero-nav">
+        <a href="#process">工程マップ</a>
+        <a href="#workflows">ワークフロー</a>
+        <a href="#services">サービス一覧</a>
+        <a href="#compare">比較表</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- 工程マップ -->
+    <section id="process">
+      <h2>🗺️ 工程マップ</h2>
+      <p class="lead">AI映像制作は、1つのツールで完結するより、工程ごとに得意なAIを組み合わせるのが主流です。各工程をクリックすると、その工程のサービスで絞り込めます。</p>
+      <div id="process-flow" class="process-flow"></div>
+    </section>
+
+    <!-- ワークフロー -->
+    <section id="workflows">
+      <h2>🧭 おすすめワークフロー</h2>
+      <p class="lead">目的別に、どのツールをどの順番で使うかのモデルルート。</p>
+      <div id="workflow-list" class="workflow-list"></div>
+    </section>
+
+    <!-- サービス一覧 -->
+    <section id="services">
+      <h2>🛠️ サービス一覧</h2>
+      <div class="controls">
+        <input type="search" id="search" placeholder="サービス名・キーワードで検索…" autocomplete="off" />
+        <div id="filters" class="filters"></div>
+      </div>
+      <p id="count" class="count"></p>
+      <div id="service-grid" class="service-grid"></div>
+    </section>
+
+    <!-- 比較表 -->
+    <section id="compare">
+      <h2>📊 比較表</h2>
+      <div class="table-scroll">
+        <table id="compare-table">
+          <thead>
+            <tr><th>サービス</th><th>主カテゴリ</th><th>得意なこと</th><th>料金</th><th>レベル</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 注意書き -->
+    <section id="notice" class="notice">
+      <h2>⚠️ 注意書き</h2>
+      <p>掲載情報はAI制作ツールの一般的な特徴と使いどころを整理したものです。料金・商用利用条件・API仕様・生成可能な内容・利用可能地域は頻繁に変わるため、利用前に必ず各サービスの公式サイト・利用規約を確認してください。</p>
+      <p>特に <strong>既存キャラの再現／有名人・実在人物の生成／声のクローン／既存楽曲風の生成／顧客・機密素材のアップロード／商用広告利用／センシティブな内容</strong> では権利・利用条件に注意が必要です。</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>出典: AI映像制作ワークフロー & ツールカタログ。Built with Claude Code.</p>
+    </div>
+  </footer>
+
+  <!-- 詳細モーダル -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="閉じる">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
